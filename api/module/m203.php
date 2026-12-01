@@ -260,7 +260,7 @@
                         <div class="work-icon">
                             <i class="fa-brands fa-figma"></i>
                         </div>
-                        <h5><a href="#">Atelier 3</a></h5>
+                        <h5><a href="/public/docs/Atelier 3 MongoDB.docx">Atelier 3</a></h5>
                         <p>Prototypage interactif et composants.</p>
                     </div>
                 </div>
