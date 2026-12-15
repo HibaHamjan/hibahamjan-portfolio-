@@ -264,6 +264,42 @@
                         <p>Prototypage interactif et composants.</p>
                     </div>
                 </div>
+                <div class="col-md-4">
+                    <div class="work-card">
+                        <div class="work-icon">
+                            <i class="fa-brands fa-figma"></i>
+                        </div>
+                        <h5><a href="/public/docs/Atelier 3 MongoDB.docx">Atelier 4</a></h5>
+                        <p>Prototypage interactif et composants.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="work-card">
+                        <div class="work-icon">
+                            <i class="fa-brands fa-figma"></i>
+                        </div>
+                        <h5><a href="/public/docs/Atelier 3 MongoDB.docx">Atelier 5</a></h5>
+                        <p>Prototypage interactif et composants.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="work-card">
+                        <div class="work-icon">
+                            <i class="fa-brands fa-figma"></i>
+                        </div>
+                        <h5><a href="/public/docs/Rapport_Atelier6_MongoDB_Tkinter.pdf">Atelier 6</a></h5>
+                        <p>Prototypage interactif et composants.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="work-card">
+                        <div class="work-icon">
+                            <i class="fa-brands fa-figma"></i>
+                        </div>
+                        <h5><a href="/public/images/eff203.jpeg">EFF</a></h5>
+                        <p>Prototypage interactif et composants.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
