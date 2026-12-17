@@ -296,7 +296,7 @@
                         <div class="work-icon">
                             <i class="fa-brands fa-figma"></i>
                         </div>
-                        <h5><a href="/public/images/eff203.jpeg">EFF</a></h5>
+                        <h5><a href="/public/docs/eff203.docx">EFF</a></h5>
                         <p>Prototypage interactif et composants.</p>
                     </div>
                 </div>
