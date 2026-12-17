@@ -269,7 +269,7 @@
                         <div class="work-icon">
                             <i class="fa-brands fa-figma"></i>
                         </div>
-                        <h5><a href="/public/docs/Atelier 3 MongoDB.docx">Atelier 4</a></h5>
+                        <h5><a href="/public/docs/at4mngdb203.docx">Atelier 4</a></h5>
                         <p>Prototypage interactif et composants.</p>
                     </div>
                 </div>
@@ -278,7 +278,7 @@
                         <div class="work-icon">
                             <i class="fa-brands fa-figma"></i>
                         </div>
-                        <h5><a href="/public/docs/Atelier 3 MongoDB.docx">Atelier 5</a></h5>
+                        <h5><a href="/public/docs/ateler5mongodb.docx">Atelier 5</a></h5>
                         <p>Prototypage interactif et composants.</p>
                     </div>
                 </div>
