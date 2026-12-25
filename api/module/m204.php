@@ -141,8 +141,8 @@
     <!-- Header -->
     <section class="module-header">
         <div class="container">
-            <h1>1. Préparation d’un projet web</h1>
-            <p>Analyse • Modélisation • Design UI/UX</p>
+            <h1>recape js</h1>
+            <p></p>
         </div>
     </section>
 
@@ -236,6 +236,16 @@
                         </div>
                         <h5><a href="public/images/atelier 2.png">Atelier 2</a></h5>
                         <p></p>
+                    </div>
+                </div>
+                <!-- Atelier 2 Figma -->
+                <div class="col-md-4">
+                    <div class="work-card">
+                        <div class="work-icon">
+                            <i class="fa-brands fa-figma"></i>
+                        </div>
+                        <h5><a href="public/docs/at4m204react.docx">Atelier 4</a></h5>
+                        <a href="https://gitlab.com/HibaHamjan/atelier4react">Préférences utilisateur</a>
                     </div>
                 </div>
 
