@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Préparation d’un projet web | Hiba Hamjan</title>
+    <title> Développement front-end avec React | Hiba Hamjan</title>
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -146,21 +146,21 @@
         </div>
     </section>
 
-    <!-- SECTION 1: UML -->
+    <!-- SECTION 1: UML 
     <section>
         <div class="container">
             <div class="section-title">
-                <h2>Partie <span>UML</span></h2>
-                <p>Analyse et modélisation des systèmes</p>
+                <h2>Partie <span>recape js</span></h2>
+                <p></p>
             </div>
 
-            <!-- Travaux Dirigés (TD 1 à 5) -->
-            <h4 class="mb-4 text-secondary">Travaux Dirigés</h4>
+             Travaux Dirigés (TD 1 à 5) 
+            <h4 class="mb-4 text-secondary">Ateliers</h4>
             <div class="row g-4 mb-5">
                 <div class="col-md-4">
                     <div class="work-card">
                         <div class="work-icon"><i class="fa-solid fa-file-code"></i></div>
-                        <h5><a href="public/docs/td 1.mdj">TD 01</a></h5>
+                        <h5><a href="/public/docs/Atelier1recapejs.docx">atelier 1</a></h5>
                         <p>TD 01.</p>
                     </div>
                 </div>
@@ -194,14 +194,14 @@
                 </div>
             </div>
 
-            <!-- Ateliers (1 à 3) -->
+             Ateliers (1 à 3) -->
             <h4 class="mb-4 text-secondary">Ateliers</h4>
             <div class="row g-4">
                 <div class="col-md-4">
                     <div class="work-card">
                         <div class="work-icon"><i class="fa-solid fa-laptop-code"></i></div>
-                        <h5><a href="public/docs/hiba_hamjan_atelier immobiliere.pdf">Atelier 01</a></h5>
-                        <p>Atelier immobiliere.</p>
+                        <h5><a href="/public/docs/Atelier1recapejs.docx">Atelier 01</a></h5>
+                        <p></p>
                     </div>
                 </div>
             </div>
@@ -212,8 +212,8 @@
     <section class="bg-light">
         <div class="container">
             <div class="section-title">
-                <h2>Partie <span>Figma</span></h2>
-                <p>Conception d'interfaces et maquetage UI/UX</p>
+                <h2>Partie <span>react js</span></h2>
+                
             </div>
 
             <div class="row g-4">
@@ -223,8 +223,8 @@
                         <div class="work-icon">
                             <i class="fa-brands fa-figma"></i>
                         </div>
-                        <h5><a href="public/images/atelier 1.png">Atelier 1</a></h5>
-                        <p></p>
+                        <h5><a href="/public/docs/reactjs1.docx">Atelier 1</a></h5>
+                        <a href="https://gitlab.com/HibaHamjan/fruityapp">fruityapp</p>
                     </div>
                 </div>
 
