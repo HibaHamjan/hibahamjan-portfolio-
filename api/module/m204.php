@@ -234,31 +234,32 @@
                         <div class="work-icon">
                             <i class="fa-brands fa-figma"></i>
                         </div>
-                        <h5><a href="public/images/atelier 2.png">Atelier 2</a></h5>
+                        <h5><a href="https://gitlab.com/HibaHamjan/atelier2react">Atelier 2</a></h5>
                         <p></p>
                     </div>
                 </div>
-                <!-- Atelier 2 Figma -->
+                 <!-- Atelier 3 Figma -->
                 <div class="col-md-4">
                     <div class="work-card">
                         <div class="work-icon">
                             <i class="fa-brands fa-figma"></i>
                         </div>
-                        <h5><a href="public/docs/at4m204react.docx">Atelier 4</a></h5>
+                        <h5><a href="https://gitlab.com/HibaHamjan/atelier3react#">Atelier 3</a></h5>
+                        <p></p>
+                    </div>
+                </div>
+                <!-- Atelier 4 Figma -->
+                <div class="col-md-4">
+                    <div class="work-card">
+                        <div class="work-icon">
+                            <i class="fa-brands fa-figma"></i>
+                        </div>
+                        <h5><a href="/public/docs/at4m204react.docx">Atelier 4</a></h5>
                         <a href="https://gitlab.com/HibaHamjan/atelier4react">Préférences utilisateur</a>
                     </div>
                 </div>
 
-                <!-- Atelier 3 Figma -->
-                <div class="col-md-4">
-                    <div class="work-card">
-                        <div class="work-icon">
-                            <i class="fa-brands fa-figma"></i>
-                        </div>
-                        <h5><a href="#">Atelier 3</a></h5>
-                        <p>Prototypage interactif et composants.</p>
-                    </div>
-                </div>
+               
             </div>
         </div>
     </section>
