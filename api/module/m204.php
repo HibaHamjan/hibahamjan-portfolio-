@@ -205,13 +205,21 @@
                     </div>
                 </div>
             </div>
-             Ateliers (1 à 3) -->
-            <h4 class="mb-4 text-secondary">Ateliers</h4>
+
             <div class="row g-4">
                 <div class="col-md-4">
                     <div class="work-card">
                         <div class="work-icon"><i class="fa-solid fa-laptop-code"></i></div>
                         <h5><a href="https://gitlab.com/HibaHamjan/atelier-2-pierre-feuille-ciseaux#">Atelier 02</a></h5>
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="work-card">
+                        <div class="work-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h5><a href="https://gitlab.com/HibaHamjan/quran-karim#">Atelier 03</a></h5>
                         <p></p>
                     </div>
                 </div>
